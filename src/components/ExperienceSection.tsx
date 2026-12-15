@@ -6,10 +6,10 @@ export function ExperienceSection() {
   const { experience, education, achievements } = portfolioConfig;
 
   return (
-    <section id="achievements" className="border-b border-zinc-800/70 py-20 sm:py-28">
+    <section id="achievements" className="border-b border-pink-200/10 py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-widest text-emerald-400">
+          <p className="font-mono text-xs uppercase tracking-widest text-pink-300">
             03 / Milestones &amp; Background
           </p>
           <h2 className="mt-2 text-3xl font-bold tracking-tight text-zinc-50 sm:text-4xl">
@@ -25,7 +25,7 @@ export function ExperienceSection() {
           {/* Competitive Programming & DSA Achievements */}
           <div className="space-y-4 lg:col-span-6">
             <div className="flex items-center gap-2.5 text-sm font-semibold text-zinc-100">
-              <Trophy className="h-4 w-4 text-emerald-400" />
+              <Trophy className="h-4 w-4 text-pink-300" />
               Competitive Programming &amp; DSA
             </div>
 
@@ -36,11 +36,11 @@ export function ExperienceSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.35, delay: idx * 0.06 }}
-                className="rounded-2xl border border-zinc-800/80 bg-zinc-900/40 p-6 transition hover:border-zinc-700"
+                className="rounded-2xl border border-pink-200/10 bg-[#130e17]/70 p-6 transition hover:border-pink-300/30"
               >
                 <div className="flex items-start justify-between gap-3">
                   <div>
-                    <span className="rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-xs text-emerald-300">
+                    <span className="rounded-md border border-pink-300/25 bg-pink-300/10 px-2.5 py-0.5 font-mono text-xs text-pink-200">
                       {item.metric}
                     </span>
                     <h3 className="mt-3 text-lg font-semibold text-zinc-100">{item.title}</h3>
@@ -52,7 +52,7 @@ export function ExperienceSection() {
                       target="_blank"
                       rel="noreferrer"
                       aria-label={`View ${item.platform} profile`}
-                      className="rounded-lg border border-zinc-800 bg-zinc-950 p-2 text-zinc-400 transition hover:border-zinc-700 hover:text-zinc-100"
+                      className="rounded-lg border border-zinc-800 bg-zinc-950 p-2 text-zinc-400 transition hover:border-pink-300/35 hover:text-pink-100"
                     >
                       <ExternalLink className="h-3.5 w-3.5" />
                     </a>
@@ -66,11 +66,11 @@ export function ExperienceSection() {
           {/* Education Timeline */}
           <div className="space-y-4 lg:col-span-6">
             <div className="flex items-center gap-2.5 text-sm font-semibold text-zinc-100">
-              <GraduationCap className="h-4 w-4 text-emerald-400" />
+              <GraduationCap className="h-4 w-4 text-pink-300" />
               Education
             </div>
 
-            <div className="relative space-y-4 border-l border-zinc-800 pl-6">
+            <div className="relative space-y-4 border-l border-pink-200/15 pl-6">
               {education.map((edu, idx) => (
                 <motion.div
                   key={edu.degree}
@@ -78,16 +78,16 @@ export function ExperienceSection() {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true, margin: '-40px' }}
                   transition={{ duration: 0.35, delay: idx * 0.06 }}
-                  className="relative rounded-2xl border border-zinc-800/80 bg-zinc-900/40 p-6"
+                  className="relative rounded-2xl border border-pink-200/10 bg-[#130e17]/70 p-6"
                 >
-                  <span className="absolute top-7 -left-[31px] flex h-3.5 w-3.5 items-center justify-center rounded-full border border-emerald-500/50 bg-[#09090b]">
-                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                  <span className="absolute top-7 -left-[31px] flex h-3.5 w-3.5 items-center justify-center rounded-full border border-pink-300/50 bg-[#0c090e]">
+                    <span className="h-1.5 w-1.5 rounded-full bg-pink-300" />
                   </span>
 
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div>
                       <h3 className="text-base font-semibold text-zinc-100">{edu.degree}</h3>
-                      <p className="mt-0.5 text-sm font-medium text-emerald-300">
+                      <p className="mt-0.5 text-sm font-medium text-pink-200">
                         {edu.institution}
                       </p>
                     </div>
@@ -96,7 +96,7 @@ export function ExperienceSection() {
                     </span>
                   </div>
 
-                  <div className="mt-3 inline-flex rounded-md border border-zinc-800 bg-zinc-950/70 px-2.5 py-1 font-mono text-xs text-zinc-200">
+                  <div className="mt-3 inline-flex rounded-md border border-pink-200/15 bg-zinc-950/70 px-2.5 py-1 font-mono text-xs text-zinc-200">
                     {edu.score}
                   </div>
 
@@ -113,19 +113,19 @@ export function ExperienceSection() {
         {experience.length > 0 && (
           <div className="mt-12 space-y-4">
             <div className="flex items-center gap-2.5 text-sm font-semibold text-zinc-100">
-              <Briefcase className="h-4 w-4 text-emerald-400" />
+              <Briefcase className="h-4 w-4 text-pink-300" />
               Experience
             </div>
             <div className="grid gap-6 md:grid-cols-2">
               {experience.map((item) => (
                 <div
                   key={item.id}
-                  className="rounded-2xl border border-zinc-800/80 bg-zinc-900/40 p-6"
+                  className="rounded-2xl border border-pink-200/10 bg-[#130e17]/70 p-6"
                 >
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <h3 className="text-base font-semibold text-zinc-100">{item.role}</h3>
-                      <p className="text-sm text-emerald-300">
+                      <p className="text-sm text-pink-200">
                         {item.company} · {item.location}
                       </p>
                     </div>

@@ -27,11 +27,11 @@ export function ProjectsSection() {
   }, []);
 
   return (
-    <section id="projects" className="border-b border-zinc-800/70 py-20 sm:py-28">
+    <section id="projects" className="border-b border-pink-200/10 py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs uppercase tracking-widest text-emerald-400">
+            <p className="font-mono text-xs uppercase tracking-widest text-pink-300">
               02 / Proof of Work
             </p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-zinc-50 sm:text-4xl">
@@ -51,8 +51,8 @@ export function ProjectsSection() {
                 onClick={() => setSelectedCategory(cat)}
                 className={`rounded-lg px-3 py-1.5 text-xs font-medium transition cursor-pointer ${
                   selectedCategory === cat
-                    ? 'bg-zinc-100 text-zinc-950'
-                    : 'border border-zinc-800/80 bg-zinc-900/50 text-zinc-400 hover:text-zinc-200'
+                    ? 'bg-pink-200 text-zinc-950'
+                    : 'border border-zinc-800/80 bg-[#130e17]/70 text-zinc-400 hover:text-zinc-200'
                 }`}
               >
                 {cat}
@@ -70,14 +70,14 @@ export function ProjectsSection() {
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.35, delay: idx * 0.05 }}
               onClick={() => setActiveProject(project)}
-              className="group relative flex cursor-pointer flex-col justify-between rounded-2xl border border-zinc-800/80 bg-zinc-900/40 p-6 transition hover:border-emerald-500/40 hover:bg-zinc-900/75"
+              className="group relative flex cursor-pointer flex-col justify-between rounded-2xl border border-pink-200/10 bg-[#130e17]/70 p-6 transition hover:border-pink-300/40 hover:bg-[#17111d]/90"
             >
               <div>
                 <div className="flex items-center justify-between gap-3">
-                  <span className="rounded-md border border-zinc-800 bg-zinc-950 px-2 py-0.5 font-mono text-[11px] text-emerald-300">
+                  <span className="rounded-md border border-pink-200/15 bg-zinc-950 px-2 py-0.5 font-mono text-[11px] text-pink-200">
                     {project.category}
                   </span>
-                  <span className="inline-flex items-center gap-1 text-xs text-zinc-400 transition group-hover:text-emerald-300">
+                  <span className="inline-flex items-center gap-1 text-xs text-zinc-400 transition group-hover:text-pink-200">
                     Details
                     <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </span>
@@ -93,7 +93,7 @@ export function ProjectsSection() {
                   {project.metrics.map((metric) => (
                     <div
                       key={metric.label}
-                      className="rounded-xl border border-zinc-800/70 bg-zinc-950/60 p-2.5"
+                      className="rounded-xl border border-pink-200/10 bg-zinc-950/60 p-2.5"
                     >
                       <div className="font-mono text-xs font-semibold text-zinc-100">
                         {metric.value}
@@ -104,7 +104,7 @@ export function ProjectsSection() {
                 </div>
               </div>
 
-              <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-zinc-800/70 pt-4">
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-pink-200/10 pt-4">
                 <div className="flex flex-wrap gap-1.5">
                   {project.stack.slice(0, 4).map((tech) => (
                     <span
@@ -131,7 +131,7 @@ export function ProjectsSection() {
                       target="_blank"
                       rel="noreferrer"
                       aria-label={`${project.title} source repository`}
-                      className="rounded-lg border border-zinc-800 bg-zinc-950 p-1.5 text-zinc-400 transition hover:border-zinc-700 hover:text-zinc-100"
+                      className="rounded-lg border border-zinc-800 bg-zinc-950 p-1.5 text-zinc-400 transition hover:border-pink-300/35 hover:text-pink-100"
                     >
                       <Github className="h-3.5 w-3.5" />
                     </a>
@@ -142,7 +142,7 @@ export function ProjectsSection() {
                       target="_blank"
                       rel="noreferrer"
                       aria-label={`${project.title} live demo`}
-                      className="rounded-lg border border-zinc-800 bg-zinc-950 p-1.5 text-zinc-400 transition hover:border-zinc-700 hover:text-zinc-100"
+                      className="rounded-lg border border-zinc-800 bg-zinc-950 p-1.5 text-zinc-400 transition hover:border-pink-300/35 hover:text-pink-100"
                     >
                       <ExternalLink className="h-3.5 w-3.5" />
                     </a>
@@ -164,12 +164,12 @@ export function ProjectsSection() {
           onClick={() => setActiveProject(null)}
         >
           <div
-            className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-zinc-800 bg-[#0d0d10] p-6 shadow-2xl sm:p-8"
+            className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-pink-200/15 bg-[#120d16] p-6 shadow-2xl sm:p-8"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-4">
               <div>
-                <span className="rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 font-mono text-xs text-emerald-300">
+                <span className="rounded-md border border-pink-300/25 bg-pink-300/10 px-2 py-0.5 font-mono text-xs text-pink-200">
                   {activeProject.category}
                 </span>
                 <h3
@@ -195,9 +195,9 @@ export function ProjectsSection() {
               {activeProject.metrics.map((metric) => (
                 <div
                   key={metric.label}
-                  className="rounded-xl border border-zinc-800 bg-zinc-950 p-3"
+                  className="rounded-xl border border-pink-200/10 bg-zinc-950 p-3"
                 >
-                  <div className="font-mono text-sm font-bold text-emerald-300 sm:text-base">
+                  <div className="font-mono text-sm font-bold text-pink-200 sm:text-base">
                     {metric.value}
                   </div>
                   <div className="mt-0.5 text-xs text-zinc-400">{metric.label}</div>
@@ -215,8 +215,8 @@ export function ProjectsSection() {
                 </p>
               </div>
 
-              <div className="rounded-xl border border-zinc-800 bg-zinc-950/80 p-4">
-                <div className="flex items-center gap-2 font-mono text-xs text-emerald-400">
+              <div className="rounded-xl border border-pink-200/10 bg-zinc-950/80 p-4">
+                <div className="flex items-center gap-2 font-mono text-xs text-pink-300">
                   <Layers className="h-3.5 w-3.5" />
                   Architecture Flow
                 </div>
@@ -232,7 +232,7 @@ export function ProjectsSection() {
                 <ul className="mt-2.5 space-y-2">
                   {activeProject.highlights.map((item, idx) => (
                     <li key={idx} className="flex items-start gap-2.5 text-sm text-zinc-300">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-pink-300" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -273,7 +273,7 @@ export function ProjectsSection() {
                   href={activeProject.liveUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-zinc-100 px-4 py-2 text-xs font-semibold text-zinc-950 hover:bg-emerald-300"
+                  className="inline-flex items-center gap-2 rounded-xl bg-pink-200 px-4 py-2 text-xs font-semibold text-zinc-950 hover:bg-pink-300"
                 >
                   <ExternalLink className="h-3.5 w-3.5" />
                   Live Demo

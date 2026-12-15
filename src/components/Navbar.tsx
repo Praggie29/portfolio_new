@@ -29,13 +29,13 @@ export function Navbar({ activeSection }: NavbarProps) {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-zinc-800/70 bg-[#09090b]/80 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-pink-200/10 bg-[#0c090e]/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
           href="#overview"
           className="group flex items-center gap-2.5 text-sm font-medium text-zinc-100"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-zinc-800 bg-zinc-900 text-emerald-400 transition-colors group-hover:border-emerald-500/40">
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-pink-300/20 bg-zinc-900/90 text-pink-300 transition-colors group-hover:border-pink-300/45">
             <Terminal className="h-4 w-4" />
           </span>
           <span className="font-mono tracking-tight">
@@ -52,8 +52,8 @@ export function Navbar({ activeSection }: NavbarProps) {
                 href={`#${link.id}`}
                 className={`rounded-lg px-3 py-1.5 text-sm transition-colors ${
                   isActive
-                    ? 'bg-zinc-800/80 text-zinc-100'
-                    : 'text-zinc-400 hover:bg-zinc-900 hover:text-zinc-200'
+                    ? 'bg-pink-300/15 text-pink-100'
+                    : 'text-zinc-400 hover:bg-zinc-900/80 hover:text-zinc-200'
                 }`}
               >
                 {link.label}
@@ -66,12 +66,12 @@ export function Navbar({ activeSection }: NavbarProps) {
           <button
             type="button"
             onClick={handleCopyEmail}
-            className="inline-flex items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900/90 px-3 py-1.5 font-mono text-xs text-zinc-300 transition hover:border-zinc-700 hover:text-zinc-100 cursor-pointer"
+            className="inline-flex items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900/90 px-3 py-1.5 font-mono text-xs text-zinc-300 transition hover:border-pink-300/30 hover:text-zinc-100 cursor-pointer"
           >
             {copied ? (
               <>
-                <Check className="h-3.5 w-3.5 text-emerald-400" />
-                <span className="text-emerald-300">Copied</span>
+                <Check className="h-3.5 w-3.5 text-pink-300" />
+                <span className="text-pink-200">Copied</span>
               </>
             ) : (
               <>
@@ -82,7 +82,7 @@ export function Navbar({ activeSection }: NavbarProps) {
           </button>
           <a
             href="#contact"
-            className="rounded-lg bg-zinc-100 px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition hover:bg-emerald-300"
+            className="rounded-lg bg-pink-200 px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition hover:bg-pink-300"
           >
             Get in touch
           </a>
@@ -100,7 +100,7 @@ export function Navbar({ activeSection }: NavbarProps) {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-zinc-800/80 bg-[#09090b] px-4 py-4 md:hidden">
+        <div className="border-t border-pink-200/10 bg-[#0c090e] px-4 py-4 md:hidden">
           <div className="flex flex-col gap-1">
             {navLinks.map((link) => (
               <a
@@ -109,7 +109,7 @@ export function Navbar({ activeSection }: NavbarProps) {
                 onClick={() => setMobileOpen(false)}
                 className={`rounded-lg px-3 py-2 text-sm ${
                   activeSection === link.id
-                    ? 'bg-zinc-800 text-zinc-100'
+                    ? 'bg-pink-300/15 text-pink-100'
                     : 'text-zinc-400 hover:bg-zinc-900 hover:text-zinc-200'
                 }`}
               >

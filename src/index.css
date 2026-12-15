@@ -8,7 +8,7 @@
 
 @layer base {
   html {
-    background-color: #09090b;
+    background-color: #0c090e;
     color: #f4f4f5;
     font-family: var(--font-sans);
   }
@@ -20,23 +20,23 @@
 
 .bg-grid-subtle {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    linear-gradient(to right, rgba(249, 168, 212, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(249, 168, 212, 0.035) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
-/* Custom subtle dark scrollbar */
+/* Custom subtle Midnight Sakura scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #09090b;
+  background: #0c090e;
 }
 ::-webkit-scrollbar-thumb {
-  background: #27272a;
+  background: #2e2233;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #3f3f46;
+  background: #4b3354;
 }

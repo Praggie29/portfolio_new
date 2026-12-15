@@ -7,6 +7,7 @@ import { ProjectsSection } from './components/ProjectsSection';
 import { ExperienceSection } from './components/ExperienceSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
+import { SakuraPetals } from './components/SakuraPetals';
 
 const sectionIds = ['overview', 'skills', 'projects', 'achievements', 'contact'];
 
@@ -35,16 +36,19 @@ export function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-[#09090b] bg-grid-subtle text-zinc-100">
-        <Navbar activeSection={activeSection} />
-        <main>
-          <Hero />
-          <SkillsSection />
-          <ProjectsSection />
-          <ExperienceSection />
-          <ContactSection />
-        </main>
-        <Footer />
+      <div className="relative min-h-screen bg-[#0c090e] bg-grid-subtle text-zinc-100">
+        <SakuraPetals />
+        <div className="relative z-10">
+          <Navbar activeSection={activeSection} />
+          <main>
+            <Hero />
+            <SkillsSection />
+            <ProjectsSection />
+            <ExperienceSection />
+            <ContactSection />
+          </main>
+          <Footer />
+        </div>
       </div>
     </MotionConfig>
   );
