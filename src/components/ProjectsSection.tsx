@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, CheckCircle2, ExternalLink, Github, Layers, X } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, ExternalLink, Github, Layers, Play, X } from 'lucide-react';
 import { portfolioConfig, type ProjectItem } from '../data/portfolio';
+import { CacheSimulator } from './CacheSimulator';
 
 const categories = ['All', 'GenAI & Backend', 'Real-Time & Cloud', 'DevOps & CI/CD'] as const;
 
@@ -125,6 +126,15 @@ export function ProjectsSection() {
                   className="flex items-center gap-2"
                   onClick={(e) => e.stopPropagation()}
                 >
+                  {project.id === 'interview-prep-platform' && (
+                    <a
+                      href="#cache-simulator"
+                      className="inline-flex items-center gap-1 rounded-lg border border-pink-300/30 bg-pink-300/10 px-2 py-1 font-mono text-[10px] text-pink-200 transition hover:bg-pink-300/20"
+                    >
+                      <Play className="h-2.5 w-2.5" />
+                      Try Demo
+                    </a>
+                  )}
                   {project.repoUrl && (
                     <a
                       href={project.repoUrl}
@@ -152,6 +162,8 @@ export function ProjectsSection() {
             </motion.article>
           ))}
         </div>
+
+        <CacheSimulator />
       </div>
 
       {/* Architecture / Case Study Modal */}
