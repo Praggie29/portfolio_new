@@ -97,6 +97,8 @@ export interface PortfolioConfig {
     headline: string;
     subheadline: string;
     about: string[];
+    focusAreas: string[];
+    longTermGoal: string;
     email: string;
     phone: string;
     socials: {
@@ -131,13 +133,15 @@ export const portfolioConfig: PortfolioConfig = {
     timezone: 'UTC+5:30',
     availableForWork: true,
     availabilityText: 'Open to SDE Internships & Full-Time Roles',
-    headline: 'Building scalable backend systems, real-time apps, and clean algorithms.',
+    headline: 'Building scalable backend systems, cloud architectures, and GenAI products.',
     subheadline:
-      'Final-year ECE undergraduate with strong foundations in Data Structures, Algorithms, and OOPs — experienced in scaling Node.js APIs, CRDT real-time sync, caching internals, and containerized CI/CD pipelines.',
+      'Final-year ECE undergraduate & aspiring Software Development Engineer with strong DSA foundations — experienced in scaling Node.js APIs, caching internals, CRDT real-time sync, and containerized CI/CD.',
     about: [
-      'Skilled in C++, Python, JavaScript, Node.js, and SQL with hands-on experience designing low-latency backend architectures — from O(1) LRU/TTL caches and Bloom Filters to conflict-free collaborative editors.',
-      'Passionate about writing clean, efficient code, benchmarking real-world throughput, and growing through thoughtful code reviews and collaborative engineering.',
+      'Skilled in C++, Python, JavaScript, Node.js, and SQL with hands-on experience engineering low-latency backends — scaling a GenAI platform 20x (4,100+ req/s at 14ms p99) via O(1) LRU/TTL caching & Bloom Filters, deploying a Yjs CRDT editor on AWS ECS, and automating Docker CI pipelines in Azure DevOps.',
+      'Driven to write clean, maintainable code and grow through thoughtful code reviews and teamwork — currently deepening expertise in System Design, Cloud, and Generative AI toward my long-term goal of becoming a Forward Deployed Engineer (FDE).',
     ],
+    focusAreas: ['System Design', 'Cloud Architecture', 'Generative AI'],
+    longTermGoal: 'Forward Deployed Engineer (FDE)',
     email: 'pragnyapraveena@gmail.com',
     phone: '+91-9154878086',
     socials: {
