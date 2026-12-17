@@ -35,16 +35,18 @@ export function Hero() {
             )}
 
             <p className="mb-3 font-mono text-xs uppercase tracking-widest text-zinc-400">
-              {profile.name} · {profile.role}
+              {profile.role}
             </p>
 
             <h1 className="text-4xl font-bold tracking-tight text-zinc-50 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.08]">
               {profile.headline}
             </h1>
 
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
-              {profile.subheadline}
-            </p>
+            <div className="mt-6 max-w-2xl space-y-3 text-base leading-relaxed text-zinc-300">
+              {profile.about.map((paragraph, idx) => (
+                <p key={idx}>{paragraph}</p>
+              ))}
+            </div>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
@@ -122,17 +124,6 @@ export function Hero() {
                   <Sparkles className="h-3 w-3 text-pink-300" />
                   SDE · 2027
                 </span>
-              </div>
-
-              <div className="mt-5">
-                <p className="font-mono text-[11px] uppercase tracking-widest text-pink-300">
-                  Summary
-                </p>
-                <div className="mt-2.5 space-y-3 text-sm leading-relaxed text-zinc-300">
-                  {profile.about.map((paragraph, idx) => (
-                    <p key={idx}>{paragraph}</p>
-                  ))}
-                </div>
               </div>
 
               <div className="mt-5 rounded-xl border border-pink-200/10 bg-zinc-950/70 p-3.5">
