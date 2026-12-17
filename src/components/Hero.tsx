@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, Code2, Compass, Github, Linkedin, MapPin, Sparkles } from 'lucide-react';
+import { ArrowRight, Code2, Github, Linkedin, MapPin, Sparkles } from 'lucide-react';
 import { portfolioConfig } from '../data/portfolio';
 
 export function Hero() {
@@ -126,29 +126,7 @@ export function Hero() {
                 </span>
               </div>
 
-              <div className="mt-5 rounded-xl border border-pink-200/10 bg-zinc-950/70 p-3.5">
-                <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                  <span className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-zinc-400">
-                    <Compass className="h-3.5 w-3.5 text-pink-300" />
-                    Current Focus
-                  </span>
-                  <span className="font-mono text-[11px] text-pink-200">
-                    Goal: {profile.longTermGoal}
-                  </span>
-                </div>
-                <div className="mt-2.5 flex flex-wrap gap-1.5">
-                  {profile.focusAreas.map((area) => (
-                    <span
-                      key={area}
-                      className="rounded-md border border-pink-300/25 bg-pink-300/10 px-2.5 py-0.5 font-mono text-[11px] text-pink-100"
-                    >
-                      {area}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <div className="mt-6 grid grid-cols-2 gap-3 border-t border-pink-200/10 pt-5">
+              <div className="mt-5 grid grid-cols-2 gap-3">
                 {profile.stats.map((stat) => (
                   <div
                     key={stat.label}
