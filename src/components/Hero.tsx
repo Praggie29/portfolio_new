@@ -51,7 +51,7 @@ export function Hero() {
                 href="#skills"
                 className="inline-flex items-center gap-2 rounded-xl bg-pink-200 px-5 py-2.5 text-sm font-semibold text-zinc-950 transition hover:bg-pink-300"
               >
-                Explore Skills Matrix
+                Explore Technical Skills
                 <ArrowRight className="h-4 w-4" />
               </a>
               <a

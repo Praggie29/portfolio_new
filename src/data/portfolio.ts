@@ -22,9 +22,6 @@ export interface StatItem {
 
 export interface SkillItem {
   name: string;
-  tier: 'Core' | 'Proficient' | 'Applied';
-  context: string;
-  featured?: boolean;
 }
 
 export interface SkillCategory {
@@ -33,13 +30,6 @@ export interface SkillCategory {
   icon: IconKey;
   summary: string;
   skills: SkillItem[];
-}
-
-export interface CompetencyPillar {
-  title: string;
-  description: string;
-  icon: IconKey;
-  tags: string[];
 }
 
 export interface ProjectItem {
@@ -108,7 +98,6 @@ export interface PortfolioConfig {
     };
     stats: StatItem[];
   };
-  competencies: CompetencyPillar[];
   skillCategories: SkillCategory[];
   projects: ProjectItem[];
   experience: ExperienceItem[];
@@ -135,10 +124,10 @@ export const portfolioConfig: PortfolioConfig = {
     availabilityText: 'Actively Seeking SDE Opportunities',
     headline: 'Building scalable backend systems, cloud architectures, and GenAI products.',
     subheadline:
-      'Final-year ECE undergraduate with strong foundations in Data Structures, Algorithms, and OOPs — actively seeking Software Development Engineer (SDE) opportunities.',
+      'Final-year ECE undergraduate actively seeking Software Development Engineer (SDE) opportunities — backed by strong DSA problem-solving, scalable backend engineering, and clean code craft.',
     about: [
-      'Skilled in C++, Python, JavaScript, Node.js, and SQL with strong problem-solving fundamentals across 1000+ DSA problems and core CS subjects (OS, DBMS, Computer Networks, OOPs).',
-      'Eager to write clean, efficient code and grow through code reviews and teamwork — currently focusing on System Design, Cloud Architecture, and Generative AI toward a long-term goal of becoming a Forward Deployed Engineer (FDE).',
+      'Strong foundations in Data Structures & Algorithms (1000+ problems, 1600+ LeetCode rating), OOPs, OS, DBMS, and Computer Networks, with proficiency in C++, Python, JavaScript, Node.js, and SQL.',
+      'Committed to writing clean, efficient code and growing through code reviews and teamwork — actively advancing in System Design, Cloud, and Generative AI toward a Forward Deployed Engineer (FDE) path.',
     ],
     focusAreas: ['System Design', 'Cloud Architecture', 'Generative AI'],
     longTermGoal: 'Forward Deployed Engineer (FDE)',
@@ -185,177 +174,90 @@ export const portfolioConfig: PortfolioConfig = {
     ],
   },
 
-  competencies: [
-    {
-      title: 'Backend & API Scaling',
-      description:
-        'High-throughput Node.js/Express REST APIs, JWT auth, load testing with Autocannon, and tail-latency optimization.',
-      icon: 'server',
-      tags: ['Node.js', 'Express.js', 'REST APIs', 'JWT', 'Autocannon'],
-    },
-    {
-      title: 'Databases & Caching',
-      description:
-        'Relational SQL and MongoDB modeling paired with O(1) LRU/TTL caching and Bloom Filters to eliminate redundant lookups.',
-      icon: 'cpu',
-      tags: ['MongoDB', 'SQL', 'LRU/TTL Cache', 'Bloom Filters'],
-    },
-    {
-      title: 'Real-Time & Full-Stack',
-      description:
-        'Low-latency WebSocket & CRDT synchronization with Socket.IO, Yjs, React, Monaco Editor, and Gemini AI workflows.',
-      icon: 'layers',
-      tags: ['React.js', 'Socket.IO', 'Yjs (CRDT)', 'Tailwind CSS'],
-    },
-    {
-      title: 'Cloud, Docker & CI/CD',
-      description:
-        'Containerized microservices on AWS ECS and multi-pipeline YAML build automation with path-based triggers in Azure DevOps.',
-      icon: 'cloud',
-      tags: ['Docker', 'AWS ECS', 'Azure DevOps', 'Linux', 'YAML'],
-    },
-  ],
-
   skillCategories: [
     {
-      id: 'languages-cs',
-      title: 'Languages & Core CS',
+      id: 'languages',
+      title: 'Programming Languages',
       icon: 'code',
-      summary:
-        'Strong algorithmic foundations across competitive programming and systems coursework.',
+      summary: 'Core languages for algorithmic problem solving, backend APIs, and data querying.',
       skills: [
-        {
-          name: 'C++',
-          tier: 'Core',
-          context: 'Primary language for DSA, competitive programming (1000+ problems), and OOPs',
-          featured: true,
-        },
-        {
-          name: 'JavaScript',
-          tier: 'Core',
-          context: 'Full-stack web development across Node.js backends and React frontends',
-          featured: true,
-        },
-        {
-          name: 'Python',
-          tier: 'Proficient',
-          context: 'Scripting, algorithmic problem solving, and backend automation',
-        },
-        {
-          name: 'SQL',
-          tier: 'Proficient',
-          context: 'Relational schema design, joins, indexing, and query optimization',
-          featured: true,
-        },
-        {
-          name: 'Data Structures & Algorithms',
-          tier: 'Core',
-          context: '1600+ LeetCode rating; trees, graphs, DP, greedy, and custom O(1) structures',
-          featured: true,
-        },
-        {
-          name: 'CS Fundamentals (OS, CN, DBMS, OOPs, System Design)',
-          tier: 'Core',
-          context: 'Concurrency, networking protocols, database internals, and scalable design basics',
-        },
+        { name: 'C++' },
+        { name: 'Python' },
+        { name: 'JavaScript' },
+        { name: 'SQL' },
+      ],
+    },
+    {
+      id: 'core-cs',
+      title: 'Core CS Fundamentals',
+      icon: 'shield',
+      summary: 'Foundational computer science concepts for clean architecture and interviews.',
+      skills: [
+        { name: 'Data Structures & Algorithms' },
+        { name: 'OOPs' },
+        { name: 'Operating Systems' },
+        { name: 'Computer Networks' },
+        { name: 'DBMS' },
+        { name: 'System Design (Basics)' },
       ],
     },
     {
       id: 'web-backend',
       title: 'Web, Backend & Real-Time',
       icon: 'server',
-      summary:
-        'Building responsive interfaces, authenticated APIs, and conflict-free collaborative apps.',
+      summary: 'Full-stack web development, authenticated APIs, and low-latency real-time sync.',
       skills: [
-        {
-          name: 'Node.js & Express.js',
-          tier: 'Core',
-          context: 'Scalable REST APIs, middleware pipelines, and high-throughput request handling',
-          featured: true,
-        },
-        {
-          name: 'React.js & Tailwind CSS',
-          tier: 'Proficient',
-          context: 'Interactive GenAI dashboards, Monaco Editor UIs, and responsive HTML/CSS layouts',
-          featured: true,
-        },
-        {
-          name: 'WebSockets, Socket.IO & Yjs (CRDT)',
-          tier: 'Applied',
-          context: 'Conflict-free multi-user real-time document synchronization with low latency',
-        },
-        {
-          name: 'REST APIs & JWT Authentication',
-          tier: 'Core',
-          context: 'Stateless auth flows, protected endpoints, and structured error handling',
-        },
-        {
-          name: 'Gemini AI & Puppeteer',
-          tier: 'Applied',
-          context: 'Resume/JD parsing, structured GenAI prep roadmaps, and headless automation',
-        },
+        { name: 'Node.js' },
+        { name: 'Express.js' },
+        { name: 'React.js' },
+        { name: 'REST APIs' },
+        { name: 'JWT Authentication' },
+        { name: 'WebSockets' },
+        { name: 'Socket.IO' },
+        { name: 'Yjs (CRDT)' },
+        { name: 'Monaco Editor' },
+        { name: 'HTML' },
+        { name: 'CSS' },
+        { name: 'Tailwind CSS' },
       ],
     },
     {
-      id: 'data-caching',
-      title: 'Databases & Caching Internals',
+      id: 'databases-caching',
+      title: 'Databases & Caching',
       icon: 'cpu',
-      summary:
-        'Eliminating database bottlenecks with custom in-memory caching and probabilistic filters.',
+      summary: 'Data persistence paired with in-memory caching and probabilistic filtering.',
       skills: [
-        {
-          name: 'MongoDB',
-          tier: 'Core',
-          context: 'Document data modeling, query optimization, and backend persistence',
-          featured: true,
-        },
-        {
-          name: 'O(1) LRU / TTL Caching',
-          tier: 'Core',
-          context: 'In-memory eviction and expiration layer absorbing traffic spikes to cut p99 to 14ms',
-          featured: true,
-        },
-        {
-          name: 'Bloom Filters',
-          tier: 'Applied',
-          context: 'Probabilistic pre-filtering to eliminate redundant MongoDB lookups',
-        },
-        {
-          name: 'Autocannon Load Testing',
-          tier: 'Applied',
-          context: 'Benchmarking throughput (~200 to 4,100+ req/sec) and p99 latency under spike loads',
-        },
+        { name: 'MongoDB' },
+        { name: 'SQL' },
+        { name: 'LRU / TTL Caching' },
+        { name: 'Bloom Filters' },
       ],
     },
     {
       id: 'tools-cloud',
-      title: 'Cloud, Containers & DevOps',
+      title: 'Tools, Cloud & DevOps',
       icon: 'cloud',
-      summary:
-        'Deploying containerized microservices and automating builds across AWS and Azure DevOps.',
+      summary: 'Containerization, cloud deployment, source control, and automated CI pipelines.',
       skills: [
-        {
-          name: 'Docker',
-          tier: 'Core',
-          context: 'Containerizing multi-service architectures and automated registry image builds',
-          featured: true,
-        },
-        {
-          name: 'AWS (ECS)',
-          tier: 'Applied',
-          context: 'Deploying containerized microservices for real-time collaborative workloads',
-          featured: true,
-        },
-        {
-          name: 'Azure DevOps & Azure Repos',
-          tier: 'Applied',
-          context: 'YAML CI pipelines with path-based triggers and per-service container pushes',
-        },
-        {
-          name: 'Git, GitHub & Linux',
-          tier: 'Core',
-          context: 'Version control, repo migrations, shell workflows, and CI/CD integration',
-        },
+        { name: 'Git' },
+        { name: 'GitHub' },
+        { name: 'Linux' },
+        { name: 'Docker' },
+        { name: 'AWS (ECS)' },
+        { name: 'Azure DevOps' },
+        { name: 'Azure Repos' },
+        { name: 'YAML Pipelines' },
+      ],
+    },
+    {
+      id: 'ai-tooling',
+      title: 'AI & Performance Tooling',
+      icon: 'sparkles',
+      summary: 'GenAI workflow integration, headless browser parsing, and API load benchmarking.',
+      skills: [
+        { name: 'Gemini AI' },
+        { name: 'Puppeteer' },
+        { name: 'Autocannon' },
       ],
     },
   ],
