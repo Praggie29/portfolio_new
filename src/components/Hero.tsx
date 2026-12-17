@@ -13,7 +13,7 @@ export function Hero() {
       {/* Subtle Midnight Sakura radial spotlight */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-40 left-1/2 h-[440px] w-[760px] -translate-x-1/2 rounded-full bg-pink-400/12 blur-[130px]"
+        className="pointer-events-none absolute -top-36 left-1/2 h-[460px] w-[820px] -translate-x-1/2 rounded-full bg-pink-400/14 blur-[135px]"
       />
 
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -21,10 +21,10 @@ export function Hero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.45, ease: 'easeOut' }}
-          className="max-w-3xl"
+          className="mx-auto max-w-3xl text-center"
         >
           {profile.availableForWork && (
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-pink-300/30 bg-pink-300/10 px-3.5 py-1 text-xs font-medium text-pink-200">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-pink-300/30 bg-pink-300/10 px-4 py-1.5 text-xs font-medium text-pink-200">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-pink-300 opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-pink-300" />
@@ -37,17 +37,17 @@ export function Hero() {
             {profile.role}
           </p>
 
-          <h1 className="text-4xl font-bold tracking-tight text-zinc-50 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.08]">
+          <h1 className="text-4xl font-bold tracking-tight text-zinc-50 sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
             {profile.headline}
           </h1>
 
-          <div className="mt-6 space-y-3 text-base leading-relaxed text-zinc-300 sm:text-lg">
+          <div className="mx-auto mt-6 max-w-2xl space-y-3 text-base leading-relaxed text-zinc-300 sm:text-lg">
             {profile.about.map((paragraph, idx) => (
               <p key={idx}>{paragraph}</p>
             ))}
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center gap-3">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a
               href="#skills"
               className="inline-flex items-center gap-2 rounded-xl bg-pink-200 px-5 py-2.5 text-sm font-semibold text-zinc-950 transition hover:bg-pink-300"
@@ -63,12 +63,12 @@ export function Hero() {
             </a>
           </div>
 
-          <div className="mt-10 flex flex-wrap items-center gap-5 text-xs text-zinc-400">
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-5 text-xs text-zinc-400">
             <span className="inline-flex items-center gap-1.5">
               <MapPin className="h-3.5 w-3.5 text-pink-300/70" />
               {profile.location} ({profile.timezone})
             </span>
-            <span className="h-3 w-px bg-zinc-800" />
+            <span className="hidden h-3 w-px bg-zinc-800 sm:inline-block" />
             <div className="flex items-center gap-4">
               <a
                 href={profile.socials.github.url}
