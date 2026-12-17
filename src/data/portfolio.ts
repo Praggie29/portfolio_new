@@ -241,6 +241,7 @@ export const portfolioConfig: PortfolioConfig = {
       skills: [
         { name: 'Git' },
         { name: 'GitHub' },
+        { name: 'Postman' },
         { name: 'Linux' },
         { name: 'Docker' },
         { name: 'AWS (ECS)' },
